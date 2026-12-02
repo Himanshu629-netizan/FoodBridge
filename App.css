@@ -1,0 +1,439 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  font-family: 'DM Sans', sans-serif;
+  color: #19372b;
+  background: #fcfdf9;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  scroll-behavior: smooth;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+.navbar {
+  max-width: 1240px;
+  margin: auto;
+  padding: 22px 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  font: 800 23px 'Manrope', sans-serif;
+  letter-spacing: -1px;
+}
+
+.logo-icon {
+  color: #398b58;
+  font-size: 29px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  color: #637167;
+  font-size: 14px;
+}
+
+.nav-links a:hover {
+  color: #28834a;
+}
+
+.nav-button,
+.primary-button,
+.secondary-button,
+.light-button {
+  min-height: 46px;
+  padding: 13px 20px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.nav-button,
+.primary-button {
+  color: white;
+  background: #277d49;
+}
+
+.nav-button:hover,
+.primary-button:hover {
+  background: #1c6438;
+  transform: translateY(-2px);
+}
+
+.menu-toggle {
+  display: none;
+  border: 0;
+  background: transparent;
+  color: #19372b;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.hero {
+  max-width: 1240px;
+  margin: 25px auto 0;
+  padding: 65px 36px 90px;
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  align-items: center;
+  gap: 65px;
+}
+
+.hero-content {
+  max-width: 590px;
+}
+
+.eyebrow {
+  color: #338550;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.hero h1,
+.impact h2,
+.how-section h2,
+.donations-section h2 {
+  font-family: 'Manrope', sans-serif;
+  font-weight: 800;
+  letter-spacing: -2px;
+}
+
+.hero h1 {
+  margin: 20px 0;
+  font-size: clamp(38px, 4.5vw, 60px);
+  line-height: 1.14;
+}
+
+.hero h1 span {
+  color: #378953;
+  display: block;
+}
+
+.hero-content > p {
+  max-width: 500px;
+  color: #6a776e;
+  line-height: 1.9;
+  font-size: 15px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 13px;
+  margin-top: 30px;
+}
+
+.secondary-button {
+  border: 1px solid #dbe5da;
+  background: white;
+}
+
+.secondary-button:hover,
+.light-button:hover {
+  background: #edf5ed;
+}
+
+.trust-note {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 30px;
+  color: #78837b;
+  font-size: 12px;
+}
+
+.trust-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #45a76a;
+}
+
+.hero-visual {
+  position: relative;
+  min-width: 0;
+}
+
+.hero-visual > img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 22px;
+  display: block;
+  background: #e5eee2;
+}
+
+.floating-card {
+  position: absolute;
+  left: -28px;
+  bottom: 35px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 18px;
+  border: 1px solid #edf0e8;
+  border-radius: 13px;
+  background: white;
+  box-shadow: 0 10px 40px #19372b12;
+}
+
+.floating-icon {
+  color: #398b58;
+  font-size: 30px;
+}
+
+.floating-card strong {
+  font-size: 13px;
+}
+
+.floating-card p {
+  margin: 6px 0 0;
+  color: #7b867d;
+  font-size: 11px;
+}
+
+.visual-tag {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  padding: 10px 14px;
+  border-radius: 30px;
+  background: #ffffffeb;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.impact,
+.how-section {
+  padding: 75px 36px;
+  text-align: center;
+}
+
+.impact {
+  background: #f3f7ef;
+}
+
+.impact h2,
+.how-section h2,
+.donations-section h2 {
+  margin: 13px 0 35px;
+  font-size: clamp(28px, 3.5vw, 40px);
+}
+
+.impact-grid,
+.steps-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  text-align: left;
+}
+
+.impact-card,
+.step-card {
+  padding: 28px;
+  border: 1px solid #e5eae1;
+  border-radius: 15px;
+  background: white;
+}
+
+.impact-icon {
+  font-size: 29px;
+}
+
+.impact-card h3,
+.step-card h3 {
+  font: 700 18px 'Manrope', sans-serif;
+}
+
+.impact-card p,
+.step-card p {
+  color: #6b786f;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.step-card > span {
+  color: #378953;
+  font: 800 25px 'Manrope', sans-serif;
+}
+
+.donations-section {
+  margin: 0 36px 80px;
+  padding: 55px;
+  border-radius: 20px;
+  background: #eaf3e6;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+.donations-section h2 {
+  margin-bottom: 12px;
+}
+
+.donations-section p {
+  max-width: 560px;
+  color: #66746a;
+  line-height: 1.8;
+}
+
+.donation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.light-button {
+  background: white;
+}
+
+.donations-section .demo-note {
+  width: 100%;
+  margin-bottom: 0;
+  font-size: 12px;
+}
+
+.footer {
+  padding: 35px;
+  border-top: 1px solid #e9eee6;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.footer p,
+.footer > span {
+  color: #78837b;
+  font-size: 12px;
+}
+
+@media (max-width: 850px) {
+  .navbar {
+    padding: 18px 22px;
+    flex-wrap: wrap;
+  }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    order: 3;
+    width: 100%;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px 0;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hero {
+    padding: 45px 22px 65px;
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .hero-visual > img {
+    height: 350px;
+  }
+
+  .floating-card {
+    left: 12px;
+  }
+
+  .impact-grid,
+  .steps-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .impact,
+  .how-section {
+    padding: 60px 22px;
+  }
+
+  .donations-section {
+    margin: 0 22px 50px;
+    padding: 30px 24px;
+  }
+
+  .footer {
+    padding: 28px 22px;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 450px) {
+  .hero h1 {
+    font-size: 38px;
+  }
+
+  .hero-actions,
+  .donation-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero-visual > img {
+    height: 280px;
+  }
+
+  .floating-card {
+    bottom: 12px;
+    padding: 12px;
+  }
+}
